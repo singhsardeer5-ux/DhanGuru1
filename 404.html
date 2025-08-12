@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found - Dhan Guru</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="images/favicon.webp" type="image/webp">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        .error-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 80vh;
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        .error-code {
+            font-size: 8rem;
+            font-weight: 700;
+            color: #0B6E4F;
+            margin: 0;
+            line-height: 1;
+        }
+        
+        .error-message {
+            font-size: 2rem;
+            color: #1F2937;
+            margin: 1rem 0 2rem;
+        }
+        
+        .error-description {
+            font-size: 1.2rem;
+            color: #4B5563;
+            margin-bottom: 2rem;
+            max-width: 600px;
+        }
+        
+        .coin-animation {
+            position: relative;
+            width: 100px;
+            height: 100px;
+            margin-bottom: 2rem;
+        }
+        
+        .coin {
+            position: absolute;
+            width: 80px;
+            height: 80px;
+            background-color: #F6A623;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #0B6E4F;
+            font-weight: bold;
+            font-size: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="top-bar">
+
+        </div>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/dhan-guru-logo.png" alt="Dhan Guru Logo">
+                    <span>Dhan Guru</span>
+                </a>
+            </div>
+            <nav class="main-nav">
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Main Page</a></li>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#how-it-works">How it Works</a></li>
+                    <li><a href="privacy.html">Privacy</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="https://play.google.com/store" class="btn btn-primary">Download on Play Store</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="error-container">
+            <div class="coin-animation">
+                <div class="coin">404</div>
+            </div>
+            <h1 class="error-code">404</h1>
+            <h2 class="error-message">Page Not Found</h2>
+            <p class="error-description">Oops! The page you're looking for seems to have disappeared like coins in a quiz game. Let's get you back on track!</p>
+            <a href="index.html" class="btn btn-primary">Back to Home</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/dhan-guru-logo.png" alt="Dhan Guru Logo">
+                    <h3>Dhan Guru</h3>
+                    <p>Quiz & Rewards App</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="privacy.html">Privacy Policy</a></li>
+                            <li><a href="terms.html">Terms of Service</a></li>
+                            <li><a href="rewards-policy.html">Rewards Policy</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-group">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="index.html#about">About Us</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                            <li><a href="https://play.google.com/store">Download App</a></li>
+                        </ul>
+                    </div>
+                    <div class="link-group">
+                        <h4>Follow Us</h4>
+                        <div class="social-links">
+                            <a href="https://facebook.com" aria-label="Facebook">FB</a>
+                            <a href="https://twitter.com" aria-label="Twitter">TW</a>
+                            <a href="https://instagram.com" aria-label="Instagram">IG</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Dhan Guru. All rights reserved.</p>
+                <p>Contact: support@dhanguru.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
